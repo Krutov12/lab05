@@ -21,3 +21,13 @@ lab05
 ```
 
 `source/Dockerfile` заканчивается `USER appuser` (uid 10001). До этой строки тот же образ отвечал `uid=0(root)`.
+
+## Обвязка
+
+В корне: `LICENSE` (MIT, 2026, Крутов Алексей), `NOTICE`, `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`.
+
+## Проверка
+
+```bash
+docker compose config
+```
